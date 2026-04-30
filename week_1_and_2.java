@@ -5,16 +5,12 @@ public class week_1_and_2 {
 
         Scanner sc = new Scanner(System.in);
 
-        System.out.print("Enter base (cm): ");
-        double base = sc.nextDouble();
+        System.out.print("Enter perimeter: ");
+        double perimeter = sc.nextDouble();
 
-        System.out.print("Enter height (cm): ");
-        double height = sc.nextDouble();
+        double side = perimeter / 4;
 
-        double areaCm = 0.5 * base * height;
-        double areaIn = areaCm / (2.54 * 2.54);
-
-        System.out.println("The Area of the triangle in sq in is " 
-                + areaIn + " and sq cm is " + areaCm);
+        System.out.println("The length of the side is " 
+                + side + " whose perimeter is " + perimeter);
     }
 }
