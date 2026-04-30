@@ -1,14 +1,23 @@
+import java.util.Scanner;
+
 public class week_1_and_2 {
     public static void main(String[] args) {
-        int costPrice = 129;
-        int sellingPrice = 191;
 
-        int profit = sellingPrice - costPrice;
-        double profitPercent = (profit / (double) costPrice) * 100;
+        Scanner sc = new Scanner(System.in);
 
-        System.out.println(
-            "The Cost Price is INR " + costPrice + " and Selling Price is INR " + sellingPrice + "\n" +
-            "The Profit is INR " + profit + " and the Profit Percentage is " + profitPercent
-        );
+        System.out.print("Enter number1: ");
+        double number1 = sc.nextDouble();
+
+        System.out.print("Enter number2: ");
+        double number2 = sc.nextDouble();
+
+        double add = number1 + number2;
+        double sub = number1 - number2;
+        double mul = number1 * number2;
+        double div = number1 / number2;
+
+        System.out.println("The addition, subtraction, multiplication, and division value of 2 numbers "
+                + number1 + " and " + number2 + " is "
+                + add + ", " + sub + ", " + mul + ", and " + div);
     }
 }
