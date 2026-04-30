@@ -5,19 +5,16 @@ public class week_1_and_2 {
 
         Scanner sc = new Scanner(System.in);
 
-        System.out.print("Enter number1: ");
-        double number1 = sc.nextDouble();
+        System.out.print("Enter base (cm): ");
+        double base = sc.nextDouble();
 
-        System.out.print("Enter number2: ");
-        double number2 = sc.nextDouble();
+        System.out.print("Enter height (cm): ");
+        double height = sc.nextDouble();
 
-        double add = number1 + number2;
-        double sub = number1 - number2;
-        double mul = number1 * number2;
-        double div = number1 / number2;
+        double areaCm = 0.5 * base * height;
+        double areaIn = areaCm / (2.54 * 2.54);
 
-        System.out.println("The addition, subtraction, multiplication, and division value of 2 numbers "
-                + number1 + " and " + number2 + " is "
-                + add + ", " + sub + ", " + mul + ", and " + div);
+        System.out.println("The Area of the triangle in sq in is " 
+                + areaIn + " and sq cm is " + areaCm);
     }
 }
