@@ -5,12 +5,12 @@ public class week_1_and_2 {
 
         Scanner sc = new Scanner(System.in);
 
-        System.out.print("Enter perimeter: ");
-        double perimeter = sc.nextDouble();
+        System.out.print("Enter temperature in Fahrenheit: ");
+        double fahrenheit = sc.nextDouble();
 
-        double side = perimeter / 4;
+        double celsiusResult = (fahrenheit - 32) * 5 / 9;
 
-        System.out.println("The length of the side is " 
-                + side + " whose perimeter is " + perimeter);
+        System.out.println("The " + fahrenheit + " fahrenheit is " 
+                + celsiusResult + " celsius");
     }
 }
